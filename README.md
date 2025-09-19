@@ -1,2 +1,5 @@
 # Bing Bong's Ascent
+A simple 2D vertical platformer for the ESP32, designed to run on a 128x64 SH1106 OLED display. Control a small character that jumps between platforms, gains points by ascending, and avoid falling off the screen. 
 ___
+## Hardware Used:
+
