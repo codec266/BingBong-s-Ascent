@@ -7,6 +7,7 @@ ___
 - Push Buttons (3x)
 - Jumper Wires
 - Breadboard
+- Passive Buzzer
 
 ## Pinout
 
@@ -24,3 +25,8 @@ ___
 | Left   | D4    |
 | Right  | D5    |
 | Jump   | D18   |
+
+**ESP32 to Passive Buzzer**
+| Passive Buzzer | ESP32 |
+|----------------|-------|
+| Positive Leg   | D25   |
