@@ -242,7 +242,7 @@ void loop() {
   display.setTextSize(1);
   display.setTextColor(SSD1306_WHITE);
   display.setCursor(0,0);
-  if (score > 0) display.print(score);
+  if (score >= 0) display.print(score);
   display.display();
 
   delay(20);
