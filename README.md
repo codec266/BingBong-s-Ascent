@@ -3,7 +3,7 @@ A simple 2D vertical platformer for the ESP32, designed to run on a 128x64 SSD13
 ___
 ## Hardware Used:
 - ESP32 DevKit V1
-- SH1106 OLED Dispalay
+- SSD1306 OLED Dispalay
 - Push Buttons (3x)
 - Jumper Wires
 - Breadboard
